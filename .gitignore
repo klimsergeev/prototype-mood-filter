@@ -1,0 +1,25 @@
+# macOS
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+
+# Редакторы и IDE
+.idea/
+.vscode/
+*.swp
+
+# Логи
+*.log
+npm-debug.log*
+
+# Секреты и локальное окружение
+.env
+.env.*
+!.env.example
+
+# Зависимости (появятся, если у прототипа заведётся тулинг)
+node_modules/
+
+# Локальные настройки Claude Code (правила в .claude/rules/ версионируются)
+.claude/settings.local.json
